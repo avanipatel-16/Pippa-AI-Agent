@@ -33,19 +33,26 @@ Pippa is a conversational AI assistant built using **Streamlit, LangChain, and L
 ## 🏗️ System Architecture
 
 ```mermaid
+
 flowchart TD
-    A[User] --> B[Streamlit Chat Interface]
-    B --> C[LangChain Agent]
-    C --> D[Groq LLM]
-    C <--> E[LangGraph InMemorySaver]
-    C --> F[Google Search Tool]
-    F --> G[Google Serper API]
-    G --> F
-    F --> C
-    D --> C
-    C --> H[Streaming Response]
-    H --> B
+    A["User"] --> B["Streamlit Chat Interface"]
+    B --> C["LangChain Agent"]
+
+    C <-->|Model requests and responses| D["Groq LLM"]
+
+    C <-->|Search tool calls and results| E["Google Search Tool"]
+    E <-->|Search queries and results| F["Google Serper API"]
+
+    C <-->|Conversation checkpoints| G["LangGraph InMemorySaver"]
+
+    C -->|Streamed response| B
+    B --> A
+
 ```
+
+
+
+
 
 ## ⚙️ How It Works
 
