@@ -5,7 +5,8 @@
 # memory
 # streaming
 # web interface
-
+import os   
+import uuid
 from dotenv import load_dotenv
 load_dotenv()
 
@@ -15,11 +16,14 @@ from langchain.agents import create_agent
 from langgraph.checkpoint.memory import InMemorySaver
 from langchain_core.tools import tool
 import streamlit as st
-import uuid 
+ 
 
 llm=ChatGroq(model='openai/gpt-oss-20b',
-             streaming=True)
-search=GoogleSerperAPIWrapper()
+             streaming=True,
+             api_key=st.secrets["GROQ_API_KEY"])
+search=GoogleSerperAPIWrapper(
+    serper_api_key=st.secrets["SERPER_API_KEY"]
+)
 # tools=[search.run]
 
 @tool
