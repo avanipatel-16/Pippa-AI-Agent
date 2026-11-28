@@ -6,6 +6,10 @@ Pippa is a conversational AI assistant built using **Streamlit, LangChain, and L
 
 [![Pippa AI Assistant](assets/pippa-demo.png)](https://pippa-ai-agent-cqshkkk38mrn5cxdshjcof.streamlit.app)
 
+### 🎥 Project Demo
+
+[Watch Pippa in Action](assets/pippa-demo-video.mov)
+
 **[Click here to try Pippa Live](https://pippa-ai-agent-cqshkkk38mrn5cxdshjcof.streamlit.app)**
 💻 **GitHub Repository:** [Pippa-AI-Agent](https://github.com/avanipatel-16/Pippa-AI-Agent)
 
