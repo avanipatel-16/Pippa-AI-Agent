@@ -2,7 +2,9 @@
 
 Pippa is a conversational AI assistant built using **Streamlit, LangChain, and LangGraph**. It uses Groq for LLM-powered responses and Google Serper for web searches, allowing users to ask questions and retrieve current information through a conversational interface.
 
-🌐 **Live Demo:** [Pippa AI Assistant](https://pippa-ai-agent-cqshkkk38mrn5cxdshjcof.streamlit.app)
+🌐 **Live Demo:** [[Pippa AI Assistant](assets/pippa-demo.png)]
+
+[To try Pippa Live : Click here ](https://pippa-ai-agent-cqshkkk38mrn5cxdshjcof.streamlit.app)
 
 💻 **GitHub Repository:** [Pippa-AI-Agent](https://github.com/avanipatel-16/Pippa-AI-Agent)
 
