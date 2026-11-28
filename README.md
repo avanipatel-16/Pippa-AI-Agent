@@ -142,12 +142,23 @@ To deploy your own instance:
 ## 📁 Project Structure
 
 ```text
+## 📁 Project Structure
+
+```text
 Pippa-AI-Agent/
+│
+├── assets/
+│   ├── pippa-demo.png
+│   └── pippa-demo-video.mov
 │
 ├── apps.py
 ├── requirements.txt
 ├── config.toml
-└── .gitignore
+├── .gitignore
+└── README.md
+```
+
+**Note:** API credentials are stored locally in `.streamlit/secrets.toml` and configured separately in Streamlit Community Cloud. This file is not committed to GitHub.
 ```
 
 ---
